@@ -13,6 +13,6 @@ Z uporabo aplikacije boste:
 ## Kako se vam zdi stran kot uporabniku?
 Veseli bomo, če nam boste podali svoje mnenje o aplikaciji in pa informacije, kje lahko kaj izboljšamo in naredimo to platformo za iskanje letalskih kart še boljšo. Hvala za vašo pomoč.
 ## POVEZAVE KONKURENCE
--[eSky](https://www.esky.eu/flights?gclid=Cj0KCQiA8vSOBhCkARIsAGdp6RQU0sbzxPRTviOAh2OdNUO5SzVnqD_Lz0vQVanldeAndlDJPBGT2DkaAmkEEALw_wcB )
--[Letalske.si](https://www.letalske.si/)
--[belmondo.si](https://www.belmondo.si/letalske-karte/)
+* [eSky](https://www.esky.eu/flights?gclid=Cj0KCQiA8vSOBhCkARIsAGdp6RQU0sbzxPRTviOAh2OdNUO5SzVnqD_Lz0vQVanldeAndlDJPBGT2DkaAmkEEALw_wcB )
+* [Letalske.si](https://www.letalske.si/)
+* [belmondo.si](https://www.belmondo.si/letalske-karte/)
